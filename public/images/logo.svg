@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#1E3A5F"/>
+  <path d="M18 38h28l-2-8H20l-2 8z" fill="#E85D04"/>
+  <circle cx="22" cy="42" r="4" fill="#F8F9FA"/>
+  <circle cx="42" cy="42" r="4" fill="#F8F9FA"/>
+  <path d="M24 30h16l2-6H22l2 6z" fill="#F8F9FA" opacity="0.9"/>
+  <text x="32" y="22" text-anchor="middle" fill="#F8F9FA" font-family="system-ui,sans-serif" font-size="11" font-weight="700">E&amp;T</text>
+</svg>
